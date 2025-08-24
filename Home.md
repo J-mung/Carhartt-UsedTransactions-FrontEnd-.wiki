@@ -23,4 +23,12 @@ AWS SDK | @aws-sdk/client-s3 | v3 | 모듈식. 사전 서명 URL 패턴과 궁�
 
 <h2>2. 설계 페이지</h2>
 
+1. [아키텍처](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
+2. [공통 모듈](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/%EA%B3%B5%ED%86%B5-%EB%AA%A8%EB%93%88)
+3. [Style](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/Style)
+4. [에러 코드 (예시)](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-(%EC%98%88%EC%8B%9C))
+
 <h2>3. 의논사항</h2>
+
+1. [[HTTP method] DELETE method 의견 및 사용](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/%5BHTTP-method%5D-DELETE-method-%EC%9D%98%EA%B2%AC-%EB%B0%8F-%EC%82%AC%EC%9A%A9)
+2. [[키워드 알림] 통신 방식 비교 (Polling, SSE)](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/%5B%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%95%8C%EB%A6%BC%5D-%ED%86%B5%EC%8B%A0-%EB%B0%A9%EC%8B%9D-%EB%B9%84%EA%B5%90-(Polling,-SSE))
