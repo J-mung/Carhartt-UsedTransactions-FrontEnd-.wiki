@@ -26,7 +26,8 @@ AWS SDK | @aws-sdk/client-s3 | v3 | 모듈식. 사전 서명 URL 패턴과 궁�
 1. [아키텍처](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 2. [공통 모듈](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/%EA%B3%B5%ED%86%B5-%EB%AA%A8%EB%93%88)
 3. [Style](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/Style)
-4. [에러 코드 (예시)](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-(%EC%98%88%EC%8B%9C))
+4. [API 규격 (샘플)](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/API-%EA%B7%9C%EA%B2%A9-(%EC%83%98%ED%94%8C))
+5. [에러 코드 (예시)](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-(%EC%98%88%EC%8B%9C))
 
 <h2>3. 의논사항</h2>
 
