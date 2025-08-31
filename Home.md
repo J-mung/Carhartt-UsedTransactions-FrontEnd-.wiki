@@ -33,3 +33,7 @@ AWS SDK | @aws-sdk/client-s3 | v3 | 모듈식. 사전 서명 URL 패턴과 궁�
 
 1. [[HTTP method] DELETE method 의견 및 사용](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/%5BHTTP-method%5D-DELETE-method-%EC%9D%98%EA%B2%AC-%EB%B0%8F-%EC%82%AC%EC%9A%A9)
 2. [[키워드 알림] 통신 방식 비교 (Polling, SSE)](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/%5B%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%95%8C%EB%A6%BC%5D-%ED%86%B5%EC%8B%A0-%EB%B0%A9%EC%8B%9D-%EB%B9%84%EA%B5%90-(Polling,-SSE))
+
+<h2>4. 아카이브</h2>
+
+1. [Cloudflare Pages 배포에 인증 추가하기](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/Cloudflare-Pages-%EB%B0%B0%ED%8F%AC%EC%97%90-%EC%9D%B8%EC%A6%9D-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)
