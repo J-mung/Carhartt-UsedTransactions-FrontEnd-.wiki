@@ -1,7 +1,7 @@
 <h2>1. 기술 스택</h2>
 <ul>
 <li>package manager는 <code>npm</code> 사용</li>
-<li>Github pages로 배포</li>
+<li>Cloudflare Pages로 배포</li>
 </ul>
 
 
