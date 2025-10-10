@@ -37,3 +37,4 @@ AWS SDK | @aws-sdk/client-s3 | v3 | 모듈식. 사전 서명 URL 패턴과 궁�
 <h2>4. 아카이브</h2>
 
 1. [Cloudflare Pages 배포에 인증 추가하기](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/Cloudflare-Pages-%EB%B0%B0%ED%8F%AC%EC%97%90-%EC%9D%B8%EC%A6%9D-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)
+2. [컴포넌트 설명](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%A4%EB%AA%85)
