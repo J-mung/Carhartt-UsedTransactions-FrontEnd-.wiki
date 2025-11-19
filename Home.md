@@ -37,4 +37,5 @@ HTTP | Axios | 1.11.0 | 인터셉터로 세션/리다이렉트/에러 공통 처
 
 1. [Cloudflare Pages 배포에 인증 추가하기](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/Cloudflare-Pages-%EB%B0%B0%ED%8F%AC%EC%97%90-%EC%9D%B8%EC%A6%9D-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)
 2. [컴포넌트 설명](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%A4%EB%AA%85)
-3. [Vite HTTPS 개발 환경용 OpenSSL 인증서 발급 가이드](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/Vite-HTTPS-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD%EC%9A%A9-OpenSSL-%EC%9D%B8%EC%A6%9D%EC%84%9C-%EB%B0%9C%EA%B8%89-%EA%B0%80%EC%9D%B4%EB%93%9C)
+3. [Vite 개발 환경에서 HTTPS 적용하기 with Proxy](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/Vite-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-HTTPS-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0-with-Proxy)
+4. [Vite HTTPS 개발 환경용 OpenSSL 인증서 발급 가이드](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/Vite-HTTPS-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD%EC%9A%A9-OpenSSL-%EC%9D%B8%EC%A6%9D%EC%84%9C-%EB%B0%9C%EA%B8%89-%EA%B0%80%EC%9D%B4%EB%93%9C)
