@@ -1,5 +1,8 @@
 ## 1. 개요
 
+API 서버 프로토콜 변경과 Cookie 보안을 위해 Secure 속성이 추가됨에 따라
+웹 서버도 HTTP 프로토콜에서 HTTPS 프로토콜로 변경 해야 합니다.
+
 이 가이드는 **OpenSSL만 사용**하여 CSR 파일 없이(`.csr` 생략)  
 자체 서명(Self-Signed) SSL 인증서를 발급하고,  
 macOS 및 Windows 환경에서 Vite 개발 서버에 적용하는 방법을 설명합니다.
