@@ -39,3 +39,4 @@ HTTP | Axios | 1.11.0 | 인터셉터로 세션/리다이렉트/에러 공통 처
 2. [컴포넌트 설명](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%A4%EB%AA%85)
 3. [Vite 개발 환경에서 HTTPS 적용하기 with Proxy](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/Vite-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-HTTPS-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0-with-Proxy)
 4. [Vite HTTPS 개발 환경용 OpenSSL 인증서 발급 가이드](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/Vite-HTTPS-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD%EC%9A%A9-OpenSSL-%EC%9D%B8%EC%A6%9D%EC%84%9C-%EB%B0%9C%EA%B8%89-%EA%B0%80%EC%9D%B4%EB%93%9C)
+5. [React Query 응답 처리 - API 함수 vs Callback(onSuccess/onError) 역할 분리](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/React-Query-%EC%9D%91%EB%8B%B5-%EC%B2%98%EB%A6%AC-%E2%80%90-API-%ED%95%A8%EC%88%98-vs-Callback(onSuccess-onError)-%EC%97%AD%ED%95%A0-%EB%B6%84%EB%A6%AC)
