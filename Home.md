@@ -32,6 +32,7 @@ HTTP | Axios | 1.11.0 | 인터셉터로 세션/리다이렉트/에러 공통 처
 
 1. [[HTTP method] DELETE method 의견 및 사용](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/%5BHTTP-method%5D-DELETE-method-%EC%9D%98%EA%B2%AC-%EB%B0%8F-%EC%82%AC%EC%9A%A9)
 2. [[키워드 알림] 통신 방식 비교 (Polling, SSE)](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/%5B%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%95%8C%EB%A6%BC%5D-%ED%86%B5%EC%8B%A0-%EB%B0%A9%EC%8B%9D-%EB%B9%84%EA%B5%90-(Polling,-SSE))
+3.  [[Image Upload]이미지 리사이징(Resizing) with pica lib](https://github.com/J-mung/Carhartt-UsedTransactions-FrontEnd-/wiki/%5BImage-Upload%5D%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%A6%AC%EC%82%AC%EC%9D%B4%EC%A7%95(Resizing)-with-pica-lib)
 
 <h2>4. 아카이브</h2>
 
